@@ -119,7 +119,7 @@ Spread your hashrate. In early September 2026 one pool held over a third of the 
 - [Sentinel BTCB2 Pool](https://pool.sentineldefensetechnologies.co.za/) - Work-weighted PPLNS-8D pool paid from the coinbase upon maturity, featuring an adaptive anti-concentration dynamic fee (0% baseline) with dual Stratum V1 and sovereign DATUM V3 template ingress.
 - [B2Pool](https://b2pool.io/) - TIDES over a window of 8x network difficulty, about 11% of network hashrate on 2 November 2026. Stratum V1, Stratum V2 with job declaration, DATUM and DATUM Prime, on six regional hosts. 1% fee from the subsidy; only the subsidy is shared, transaction fees stay with the pool. *Custodial: pays from the pool wallet after block maturity, minimum 10,000 sats.*
 - [Omega Pool](https://omegapool.tech/) - RATUM Prime DATUM pool paid from the coinbase over an 8x window. 0.5% fee. DATUM at `omegapool.tech:28915`. *New.*
-- [Paperclip Pool](https://pool.paperclippool.xyz/) - DATUM plus TIDES, paid from the coinbase. 0% with your own DATUM Gateway; the public stratum costs 3%, of which 2% is paid as a bonus to DATUM miners and 1% to the operator. DATUM at `pool.paperclippool.xyz:28915`. *Calls itself a test.*
+- [Paperclip Pool](https://pool.paperclip-xbt.xyz/overview/) - Live mainnet pool using DATUM and TIDES. Direct DATUM has a 0% pool fee at `pool.paperclip-xbt.xyz:28915`. The public Stratum V1 backup charges 3%, with two percentage points going to eligible DATUM miners and one to the operator.
 
 ### Gateways and miner software
 

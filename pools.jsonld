@@ -479,8 +479,8 @@
       "item": {
         "@type": "Service",
         "name": "Paperclip Pool",
-        "url": "https://pool.paperclippool.xyz/",
-        "description": "DATUM plus TIDES pool paid from the coinbase.",
+        "url": "https://pool.paperclip-xbt.xyz/overview/",
+        "description": "Mainnet mining pool using DATUM and TIDES, with direct coinbase payouts and separate settlement.",
         "serviceType": "Mining pool",
         "areaServed": "Bitcoin BLAKE2b chain",
         "additionalProperty": [
@@ -492,7 +492,7 @@
           {
             "@type": "PropertyValue",
             "name": "datumEndpoint",
-            "value": "pool.paperclippool.xyz:28915"
+            "value": "pool.paperclip-xbt.xyz:28915"
           },
           {
             "@type": "PropertyValue",
@@ -507,7 +507,7 @@
           {
             "@type": "PropertyValue",
             "name": "status",
-            "value": "test"
+            "value": "live on mainnet"
           }
         ]
       }
