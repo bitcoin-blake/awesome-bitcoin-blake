@@ -94,25 +94,25 @@
       - [blakerunner](https://github.com/satoshipuzzles/blakerunner)
   - [Mining · 34 ›](./list-mining.jsonld)
     - [Pools · 15 ›](./list-mining-pools.jsonld)
-      - Unflagged · 6
+      - Unflagged · 7
         - [Lazarus Pool](https://pool.lazarus-xbt.xyz/)
         - [CONVOY](https://convoy.xyz/)
         - [Xor Pool](https://xorpool.com/)
         - [Blockvase Pool](https://blockvase.com/#pool)
         - [Terminus Pool](https://terminuspool.xyz/)
         - [Sentinel BTCB2 Pool](https://pool.sentineldefensetechnologies.co.za/)
-      - Flagged: experimental, testnet… · 9
+        - [Paperclip Pool](https://pool.paperclip-xbt.xyz/overview/)
+      - Flagged: experimental, testnet… · 8
         - RATUM Prime → c2pool
           - [RATUM Prime](https://pool.iohzrd.tech/)
           - [Tyger Pool](https://tygerpool.com/)
           - [RIPTIDE](https://riptide.maveth.ca/)
           - [gridpool-blake2b](https://github.com/gridlabs-science/gridpool-blake2b)
           - [c2pool](https://github.com/frstrtr/c2pool)
-        - AlphaPool BLAKE2b → Paperclip Pool
+        - AlphaPool BLAKE2b → Omega Pool
           - [AlphaPool BLAKE2b](https://knots.alphapool.tech/)
           - [B2Pool](https://b2pool.io/)
           - [Omega Pool](https://omegapool.tech/)
-          - [Paperclip Pool](https://pool.paperclippool.xyz/)
     - [Gateways and miner software · 14 ›](./list-mining-gateways-and-miner-software.jsonld)
       - Unflagged · 11
         - CONVOY DATUM Gateway → paulscode/datumg…
