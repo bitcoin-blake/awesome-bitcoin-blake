@@ -242,6 +242,7 @@ Listed because people ask, not as a recommendation. These are small custodial ve
 - [btc-blake2b.org](https://btc-blake2b.org/) - Community site for the fork, also served as bitcoin-blake2b.org and reached via the bitcoinknots.org/learn/2026-blake2b link in the release notes. Pages for [getting started](https://btc-blake2b.org/getting-started), [how it works](https://btc-blake2b.org/how-it-works), [what you need to know](https://btc-blake2b.org/you-need-to-know), [node operators](https://btc-blake2b.org/nodes), [miners and DATUM](https://btc-blake2b.org/miners), [solo mining](https://btc-blake2b.org/mining), [developers](https://btc-blake2b.org/developers) and [FAQ](https://btc-blake2b.org/faq). Source at [innerhat-dev/bitcoin-blake2b.org](https://github.com/innerhat-dev/bitcoin-blake2b.org).
 - [bitcoinbip110.org](https://github.com/Bitcoin-BIP110/bitcoinbip110.github.io) - Technical reference and network observatory that keeps BIP 110, the enforcement branch, and the BLAKE2b chain terminologically distinct. Cites primary sources.
 - [The Bitcoin Manual: What is the BLAKE2b hard fork?](https://thebitcoinmanual.com/articles/blake2b-hard-fork/) - Plain-language explainer written 17 August 2026, before activation.
+- [https://groups.google.com/u/1/g/bitcoin-devel](https://groups.google.com/u/1/g/bitcoin-devel) -Bitcoin development new mailing list.
 
 ## Community and news
 
