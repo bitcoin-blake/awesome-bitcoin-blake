@@ -195,8 +195,17 @@ All from the privkey.io team behind Shrike. Each signs inputs that declare hash 
 
 ## Lightning
 
+### Nodes
+
+- [Lightning Fork](https://github.com/paulscode/lightning-fork) - paulscode's lnd fork for Bitcoin, following Bitcoin Knots 29.4.1 and later. Builds against paulscode/btcd-blake2b for the 164-byte header, and runs against a Knots node or as a neutrino light client.
+- [privkeyio/lightning](https://github.com/privkeyio/lightning/tree/v26.06.7-blake2b) - Core Lightning that parses the 164-byte v2 header and computes the block id with BLAKE2b, so it keeps following the chain past the activation height.
 - [dln-node-knots](https://github.com/DarkWebDivingClub/dln-node-knots) - ldk-node Lightning node for the BLAKE2b chain, built on header-aware `rust-bitcoin-knots` and `rust-lightning-knots` crates behind a `blake2b` feature. *Regtest and end-to-end tests only so far.*
-- [privkeyio/lightning](https://github.com/privkeyio/lightning/tree/v26.06.7-blake2b) - Core Lightning that parses the 164-byte v2 header and computes the block id with BLAKE2b, so block ids keep matching the backend across the activation height. Without it lightningd cannot parse the activation block at all.
+
+### Explorers
+
+- [LNrank.com](https://lnrank.com) - Lightning explorer for Bitcoin (BIP-110, BLAKE2b, XBT), fed by its own lnd node every 10 minutes: graph and world map of public nodes and channels, node rankings and details, channel activity, and network statistics over time (capacity, fees, chance a payment gets through by size). Links funding transactions to mempool.guide. *Closed source.*
+- [Nodex](https://nodex.kilombino.com) - Kilombino's Lightning node explorer for Bitcoin, built from the start10 LND graph via mempool.kilombino.com/lightning. *Source not published.*
+- [Paperclip Lightning explorer](https://lightning.paperclip-xbt.xyz) - Paperclip's view of Bitcoin's public Lightning nodes and the channels connecting them, with a link to Paperclip's published status. *Source not published.*
 
 ## Cross-chain and replay
 
