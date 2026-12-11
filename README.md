@@ -65,7 +65,12 @@ Read from `src/kernel/chainparams.cpp`, `src/kernel/chainparamsbase.cpp` and `sr
 - [blake playground](https://github.com/play-grounds/blake) - The same wallet as blaketest switched to mainnet. [Live](https://play-grounds.github.io/blake/). *Experimental and unaudited, keys stored unencrypted in the browser, small amounts only.*
 - [blaketest](https://github.com/bitcoin-blake/blaketest) - Client-side taproot web wallet for the chain's testnet4, signing with the unified sighash. Keys stay in the browser, API base overridable to point at your own node. [Live](https://bitcoin-blake.github.io/blaketest/). *Testnet4 only.*
 - [Kilombino Bitcoin-Blake2b wallet](https://github.com/Kilombino/pyblock-watch) - Android wallet that watches any xpub across both chains side by side, or spends as a hot wallet whose seed is generated on the phone from physical dice and held behind Android Keystore biometrics. Apache-2.0, reproducible builds, no Google Play Services, and the BLAKE2b side can point at your own Electrum server. Published through [Zapstore](https://zapstore.dev/). *Spends are P2WPKH signed with plain `SIGHASH_ALL`, not the unified sighash, so spending a coin that predates the fork can be replayed onto the SHA256d chain. Watch-only mode holds no keys and has no such caveat.*
-- [pyblock-blake2b](https://github.com/AstrolexisAI/pyblock-blake2b) - Native Android self-custody wallet for the BLAKE2b chain, on-device keys via bdk-ffi, with an unlock step for replay-locked coins. *New, single vendor, unaudited.*
+- [PyBLOCK Phone Apps](https://b.pyblock.xyz:8443/app.php) - Native Android and iOS self-custody wallet for the BLAKE2b chain, on-device keys via bdk-ffi, with an unlock step for replay-locked coins. *New, single vendor, unaudited.*
+  - Android 
+    - [APK](https://gitlab.com/astrolexis-group1/pyblock-blake2b)
+  - iOS
+    - [Testflight](https://testflight.apple.com/join/dtAY8qcz)
+    - [AppStore](https://apps.apple.com/mx/app/pyblock-blake2b/id6807077712)
 - [Canary](https://github.com/privkeyio/canary) - Watch-only wallet monitor with transaction and balance notifications, patched to read the 164-byte header and its BLAKE2b block id. Needs a BLAKE2b-aware Electrum server. *Unaudited.*
 - [Autarki](https://autarki.app/) - Self-custodial wallet and shop for XBT and BTC. You keep the 24 words. Lightning or on-chain. StartOS, Umbrel, or Ubuntu. [Releases and checksums](https://github.com/RouteHash-com/autarki). *Beta. Install packages are published; the wallet program source is not in that repository.*
 - [Fortis Wallet](https://fortistechlabs.com) - Android wallet with on-chain and Lightning wallets for both XBT and BTC. Up to 10 named on-chain wallets, any mix of the two chains, from one recovery phrase, and a separate BTC and XBT Lightning wallet, each with its own phrase. Every XBT send is signed with the unified sighash, and a BTC send can optionally carry an OP_RETURN that makes it invalid on XBT. Keys are generated and encrypted on the phone and locked behind biometrics. Also atomic, non-custodial BTC to XBT swaps and Lightning addresses (`name@fortis.cash`), plus a browser version at [app.fortistechlabs.com](https://app.fortistechlabs.com/). MIT, direct APK download, Obtainium and [Zapstore](https://zapstore.dev/apps/com.fortistechlabs.wallet). [Source](https://github.com/fortistechlabs/fortis). *Unaudited. Lightning is beta and XBT Lightning is new. Small Lightning payments are held on a Fortis server balance, up to 50,000 sat each, until they move into your own channel.*
@@ -95,6 +100,7 @@ Electrum verifies headers itself, so a fork needs a BLAKE2b-aware client, not ju
 - [blakerunner (forever21.lol)](https://github.com/satoshipuzzles/blakerunner) - Synthwave block explorer plus Nostr lounge. Explorer data is proxied from mempool.guide. *Holds a Nostr key in the browser that doubles as a Bitcoin key and signs on-chain spends without `SIGHASH_UNIFIED`. Do not fund it.*
 - [blockvase.com](https://blockvase.com/) - Live block viewer on the BLAKE2b chain, fed by Blockvase Knots nodes. Recent blocks, mempool, fees, and search by transaction id or block height.
 - [2rdzy/btc-rpc-explorer](https://github.com/2rdzy/btc-rpc-explorer) - Self-hosted explorer fork of BTC RPC Explorer for the BLAKE2b chain, for your own Knots node. Address history is optional via Electrum servers such as Fulcrum. TypeScript, Docker image, MIT. Release v4.0.0.
+- [PyBLOCK Block Explorer](https://b.pyblock.xyz:8443/blocks.php) - Blocks mined by users at PyBLOCK POOL. With info, quality, txt, etc.
 
 ## Mining
 
@@ -138,6 +144,9 @@ Spread your hashrate. In early September 2026 one pool held over a third of the 
 - [hashgg](https://github.com/paulscode/hashgg) - Expose a DATUM Gateway stratum port to the internet without port forwarding. The Companion variant pairs with the BLAKE2b gateway on StartOS.
 - [pickhash](https://github.com/paulscode/pickhash) - Rent BLAKE2b Siacoin hashrate from MiningRigRentals and point it at your own gateway. Spends money through your MiningRigRentals API key. *Pre-1.0, experimental.*
 - [c_datum_prime](https://github.com/Blockvase/c_datum_prime) - C port of RATUM Prime. DATUM pool server only: not a miner gateway and not a public Stratum server. AGPL-3.0 or later.
+- PyBLOCK Miners:
+  - [PyBLOCK-Browser-Miner](https://b.pyblock.xyz:8443/pyblockminer.php) - The best tool to mine BLAKE2b with a CPU, built by the PyBLØCK Crew.
+  - [PyBLOCK-TUI-Miner](https://gitlab.com/astrolexis-group1/pyblock-miner) - A terminal (TUI) miner CPU/GPU: You mine to your own Bitcoin address and every block is paid straight into it, on-chain in the coinbase — shared by weight on WAVICLES, CHIRP and CAROUSEL, through a DATUM gateway of your own.
 
 ### Hashrate rental
 
@@ -163,6 +172,7 @@ Spread your hashrate. In early September 2026 one pool held over a third of the 
 - [mempool-pruned-startos](https://github.com/paulscode/mempool-pruned-startos) - Mempool explorer for a pruned node, installs alongside official Mempool.
 - [privkeyio/fulcrum-startos](https://github.com/privkeyio/fulcrum-startos) - The Fulcrum BLAKE2b fork packaged as a flavour of the StartOS `fulcrum` package, so it replaces the marketplace build in place and keeps its index. Universal package, x86_64 and aarch64.
 - [privkeyio/canary-startos](https://github.com/privkeyio/canary-startos) - Canary packaged as a StartOS flavour. Switches in place with no resync and depends on the BLAKE2b Fulcrum flavour.
+- [PyBLOCK StartOS Store](http://start9.pyblock.xyz/) - 3 Gateways, 2 Nodes, PyBLOCK Dashboard, Hashrate Agent, Laguz, 3 Fallback Gateways, etc. 
 
 Not yet on the chain: Start9's official Knots package and paulscode's knots-rdts and knots-prerdts packages ship Knots 29.4 without BLAKE2b and stall at block 961,639. Start9's registry has de-listed its Knots branch, so BLAKE2b Knots on StartOS is sideload only.
 
@@ -171,6 +181,7 @@ Not yet on the chain: Start9's official Knots package and paulscode's knots-rdts
 - [Umbrel Bitcoin Node (Knots)](https://github.com/Retropex/umbrel-bitcoin) - The official Umbrel Bitcoin app, powered by Bitcoin Knots, updated to `v29.4.1.knots20260508` on 2 September.
 - [PaulsCode community app store](https://github.com/paulscode/umbrel-store) - Knots (BLAKE2b) 29.4.1, DATUM (BLAKE2b), mempool-pruned and Pickhash for Umbrel.
 - [Retropex/docker-electrs](https://github.com/Retropex/docker-electrs) - Umbrel-lineage electrs container switched to the jasonsopko BLAKE2b build.
+- [PyBLOCK Umbrel Store](https://github.com/PyBLOCK-Bitcoin/PyBLOCK-Umbrel-Store) - 3 Gateways, 2 Nodes, PyBLOCK Dashboard, Hashrate Agent, Laguz, 3 Fallback Gateways, etc. 
 
 ### Docker and distributions
 
@@ -226,6 +237,7 @@ Listed because people ask, not as a recommendation. These are small custodial ve
 - [SafeTrade](https://safetrade.com/exchange/XBT-USDT?type=basic) - XBT/USDT. Listed alongside a separate BTC market, so check you are on XBT.
 - [AltQuick](https://altquick.com/market/bitcoin-blake2b-bitcoin/) - BTC2B/BTC, a US exchange running since 2015 and the one BTC pair. Deposits use the same bech32 address for Bitcoin and BLAKE2b, so an unsplit send credits both; the exchange's own [asset page](https://altquick.com/) says so. Ticker BTC2B, not XBT.
 - ⚠️ [NeoxEX](https://neoxa.exchange/trade/BTCB2_USDC) - XBT/USDC spot market, URL uses BTCB2. **Also the market for ECX: read the warning below before using it.**
+- [PyBLOCK Exchange](https://exchange.pyblock.xyz/) - BTC/SPM - Lightning Exchange.
 
 > [!CAUTION]
 > **NeoxEX lists [ECX](https://neoxa.exchange/trade/ECX_USDT), a fork that moved coins without their owners' keys.** As of 3 November 2026 it is the first exchange and the only spot market on [ecash.com/buy](https://ecash.com/buy/).
@@ -253,6 +265,14 @@ Listed because people ask, not as a recommendation. These are small custodial ve
 - [PaulsCode forum: Knots 29.4 BIP-110 blocks](https://paulscode.com/t/knots-29-4-8-05-2026-bip-110-blocks/1240) - Support thread, started 30 August, on the Start9 and Umbrel Knots packages across the fork.
 - [Bitcoin BLAKE2b hard fork explained (CryptoDad Q&A)](https://www.youtube.com/watch?v=_dZQ-I2OEo4) - Pre-activation video Q&A from 29 August.
 - [Joint statement of OCEAN and Luke Dashjr](https://www.prnewswire.com/news-releases/joint-statement-of-ocean-and-luke-dashjr-302864347.html) - Primary source on the OCEAN separation and CONVOY, 29 August.
+- PyBLOCK
+  - [Telegram](https://t.me/pyblockpool)
+  - Bots
+    - [Blocks bot](https://t.me/pyblock_blocks_bot)
+    - [Releases bot](https://t.me/pyblock_releases_bot)
+  - Nostr
+	- Blocks bot: npub1j7jjmfue9p6c5audr8z38dn7lyyghpdyznq82zctap8wrlsqc73s7mt5ck
+	- Releases bit: npub1zwlesfdpphrnwdwjkrpy98ypjkrh4cqj4f9gmcx5yc34hzksyy3qjpnnk8
 
 ## Contributing
 
