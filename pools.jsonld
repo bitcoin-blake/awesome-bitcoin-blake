@@ -9,8 +9,8 @@
     "name": "Awesome Bitcoin BLAKE",
     "url": "https://github.com/bitcoin-blake/awesome-bitcoin-blake"
   },
-  "dateModified": "2026-11-02",
-  "numberOfItems": 15,
+  "dateModified": "2026-12-16",
+  "numberOfItems": 16,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -508,6 +508,40 @@
             "@type": "PropertyValue",
             "name": "status",
             "value": "live on mainnet"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Service",
+        "name": "PyBLOCK Pool",
+        "url": "https://be.pyblock.xyz/",
+        "description": "Three DATUM pools paid from the coinbase, mined through your own node and gateway: WAVICLES, CHIRP and CAROUSEL.",
+        "serviceType": "Mining pool",
+        "areaServed": "Bitcoin BLAKE2b chain",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "payoutScheme",
+            "value": "WAVICLES: TIDES; CHIRP: shared among regular miners; CAROUSEL: solo"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "datumEndpoint",
+            "value": "WAVICLES b.pyblock.xyz:28915; CAROUSEL b.pyblock.xyz:28916; CHIRP b.pyblock.xyz:28917"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "fee",
+            "value": "WAVICLES 0%, CHIRP 0%, CAROUSEL 1%"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "custody",
+            "value": "non-custodial"
           }
         ]
       }
