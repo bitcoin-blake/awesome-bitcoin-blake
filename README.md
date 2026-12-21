@@ -125,6 +125,7 @@ Spread your hashrate. In early September 2026 one pool held over a third of the 
 - [Omega Pool](https://omegapool.tech/) - RATUM Prime DATUM pool paid from the coinbase over an 8x window. 0.5% fee. DATUM at `omegapool.tech:28915`. *New.*
 - [Paperclip Pool](https://pool.paperclip-xbt.xyz/overview/) - Live mainnet pool using DATUM and TIDES. Direct DATUM has a 0% pool fee at `pool.paperclip-xbt.xyz:28915`. The public Stratum V1 backup charges 3%, with two percentage points going to eligible DATUM miners and one to the operator.
 - [PyBLOCK Pool](https://be.pyblock.xyz/) - Three DATUM pools paid from the coinbase, each mined through your own node and gateway: WAVICLES (TIDES, 0% fee, `b.pyblock.xyz:28915`), CHIRP (each block shared among the pool's regular miners, 0% fee, `b.pyblock.xyz:28917`) and CAROUSEL (solo, the finder keeps the block, 1% fee, `b.pyblock.xyz:28916`). No public stratum since 14 November 2026.
+- [BCMonster](https://bcmonster.com/btcb2-mining-pool.html) - PPLNS pool paid from the coinbase over a window of 2x network difficulty, or solo where the finder's address gets the whole block. 1.5% fee taken in the same coinbase, no pool wallet. Own Knots node and DATUM gateways serving Stratum V1 to BLAKE2b ASICs: pool `bcmonster.com:2830` (`:2831` for 600 TH/s+ rigs and rentals), solo `:2828`/`:2829`, same ports on `eu.stratum.bcmonster.com` (Frankfurt). *Closed-source.*
 
 ### Gateways and miner software
 
