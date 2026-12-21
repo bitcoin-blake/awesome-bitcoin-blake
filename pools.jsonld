@@ -9,7 +9,7 @@
     "name": "Awesome Bitcoin BLAKE",
     "url": "https://github.com/bitcoin-blake/awesome-bitcoin-blake"
   },
-  "dateModified": "2026-12-16",
+  "dateModified": "2026-12-20",
   "numberOfItems": 16,
   "itemListElement": [
     {
@@ -388,7 +388,7 @@
         "@type": "Service",
         "name": "Sentinel BTCB2 Pool",
         "url": "https://pool.sentineldefensetechnologies.co.za/",
-        "description": "Work-weighted PPLNS-8D pool with an adaptive anti-concentration fee, Stratum V1 and DATUM.",
+        "description": "Accountless work-weighted PPLNS-8D pool with an adaptive dynamic fee, hosted Stratum V1 and native Sovereign DATUM V3.",
         "serviceType": "Mining pool",
         "areaServed": "Bitcoin BLAKE2b chain",
         "additionalProperty": [
@@ -399,8 +399,23 @@
           },
           {
             "@type": "PropertyValue",
+            "name": "datumEndpoint",
+            "value": "datum.sentineldefensetechnologies.co.za:28916"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "stratumEndpoint",
+            "value": "datum.sentineldefensetechnologies.co.za:28915"
+          },
+          {
+            "@type": "PropertyValue",
             "name": "fee",
-            "value": "adaptive, 0% baseline"
+            "value": "adaptive dynamic, 0% baseline (check site for live rate)"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "status",
+            "value": "early access / beta; pool server source not published"
           }
         ]
       }
