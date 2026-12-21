@@ -9,8 +9,8 @@
     "name": "Awesome Bitcoin BLAKE",
     "url": "https://github.com/bitcoin-blake/awesome-bitcoin-blake"
   },
-  "dateModified": "2026-12-16",
-  "numberOfItems": 16,
+  "dateModified": "2026-12-21",
+  "numberOfItems": 17,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -542,6 +542,45 @@
             "@type": "PropertyValue",
             "name": "custody",
             "value": "non-custodial"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Service",
+        "name": "BCMonster",
+        "url": "https://bcmonster.com/btcb2-mining-pool.html",
+        "description": "PPLNS pool paid from the coinbase over a 2x network-difficulty window, or solo where the finder gets the whole block. US and Frankfurt servers.",
+        "serviceType": "Mining pool",
+        "areaServed": "Bitcoin BLAKE2b chain",
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "payoutScheme",
+            "value": "PPLNS or solo"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "stratumEndpoint",
+            "value": "bcmonster.com:2830"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "fee",
+            "value": "1.5%"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "custody",
+            "value": "non-custodial"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "status",
+            "value": "closed-source pool software"
           }
         ]
       }
