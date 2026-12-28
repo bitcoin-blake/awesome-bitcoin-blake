@@ -203,6 +203,7 @@ All from the privkey.io team behind Shrike. Each signs inputs that declare hash 
 - [privkeyio/embit](https://github.com/privkeyio/embit) - embit with `sighash_unified()` on transactions and streaming PSBT views, plus hash-type negotiation in signing. Used by the SeedSigner build.
 - [privkeyio/rust-bitcoin](https://github.com/privkeyio/rust-bitcoin) - rust-bitcoin with the 164-byte header and its BLAKE2b block id, keyed off the header's top version bit. Branch `0.32.xx` is what bdk and electrum-client pin; `master` carries the 0.33 line.
 - [privkeyio/rust-electrum-client](https://github.com/privkeyio/rust-electrum-client) - electrum-client that splits a batch of concatenated headers by parsed length rather than a fixed 80-byte stride, so a mixed-width `blockchain.block.headers` response reads correctly.
+- [Experimental XBT Ark Service Provider](https://github.com/connorslab/paperclip-asp) based on Bark by Second and the Bark contributors. This repository contains the server and its shared dependencies.
 
 ## Lightning
 
